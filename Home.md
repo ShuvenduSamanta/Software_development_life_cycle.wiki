@@ -12,15 +12,17 @@ If we don't follow sdlc,
 * chances are there we might not get the proper requirement documents.
 * chances are there to delay to complete the project.
 
-## Diagram & stages of SDLC :
+### Diagram & stages of SDLC :
 
 
-## Types Of SDLC models :
+### Types Of SDLC models :
 
-1. Waterfall Model
-2. Spiral Model
-3. V & V Model 
-4. Prototype Model
-5. Derived Model
-6. Hybrid Model
-7. Agile Model
+```diff
+- 1. Waterfall Model
++ 2. Spiral Model
++ 3. V & V Model 
+- 4. Prototype Model
+- 5. Derived Model
+- 6. Hybrid Model
++ 7. Agile Model
+```
