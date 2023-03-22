@@ -26,3 +26,7 @@ If we don't follow sdlc,
 - 6. Hybrid Model
 + 7. Agile Model
 ```
+
+## Waterfall Model :
+
+Waterfall model is a step by step process / standard procedure to develop a new software.
